@@ -1,2 +1,17 @@
-# ME3060-project-template
-Template repository for ME3060 group projects
+# Project Title
+
+**Group:** GXX  
+**Supervisor:** Dr. ...
+
+| Member | E-Number | Contribution |
+|--------|----------|--------------|
+|        |          |              |
+
+## Problem and Objectives
+
+## Design Summary
+(add one main photo or CAD image)
+
+## Results
+
+## References
